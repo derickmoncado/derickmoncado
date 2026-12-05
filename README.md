@@ -1,4 +1,4 @@
-Hey there 👋 I'm Derick
+# Hey there 👋 I'm Derick
 Senior Front End Software Engineer | Developer Advocate
 --------------------------
 
